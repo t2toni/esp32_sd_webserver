@@ -37,6 +37,8 @@ esp32_sd_webserver/
 ├── web/
 │   ├── index.html            # Readable web UI template reference
 │   └── optimized_index.html  # Minified HTML UI template
+├── docs/
+│   └── screenshots/          # Web UI screenshots for README
 ├── .gitignore                # PlatformIO, IDE, secrets, and OS ignore rules
 └── README.md                 # Project documentation
 ```
@@ -102,12 +104,13 @@ esp32_sd_webserver/
 
 ## Screenshots
 
-> Add screenshots of your running ESP32 NAS web UI (dashboard, grid/list view, dark mode, mobile view) in a `docs/screenshots/` folder and link them below:
->
-> ```markdown
-> ![ESP32 NAS Dashboard](docs/screenshots/dashboard.png)
-> ![Dark Mode & File Grid](docs/screenshots/dark-mode.png)
-> ```
+### Light Mode (Grid View)
+
+![ESP32 NAS Light Mode Grid View](docs/screenshots/dashboard-light.png)
+
+### Dark Mode (List View)
+
+![ESP32 NAS Dark Mode List View](docs/screenshots/dashboard-dark-list.png)
 
 ## Troubleshooting
 
