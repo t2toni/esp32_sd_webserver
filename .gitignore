@@ -1,0 +1,39 @@
+# PlatformIO build & cache artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Compiled binaries & object files
+*.bin
+*.elf
+*.map
+*.o
+*.d
+*.hex
+
+# IDE & editor files
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# Environment & local secrets
+.env
+.env.*
+*.local
+secrets.h
+include/secrets.h
+src/secrets.h
+
+# Node / frontend tooling (if used locally)
+node_modules/
+npm-debug.log*
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+*.swp
+*~
